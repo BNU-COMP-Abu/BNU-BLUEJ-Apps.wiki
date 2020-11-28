@@ -58,10 +58,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 101,<br/> Name = "Volkswagen Golf MK5" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
+| 02 | Add Product | id = 102,<br/> Name = "Honda Civic Type R" | Product added |  | |
+| 03 | Add Product | id = 103,<br/> Name = "Nissan Micra" | Product added |  | |
+| 04 | Add Product | id = 104,<br/> Name = "Bently Continental" | Product added |  | |
+| 05 | Add Product | id = 105,<br/> Name = "Hyundai I30" | Product added |  | |
 | 06 | Add Product<br/>(duplicate ID) |  name = "New Product" | New ID Added | New ID Added |  |
 | 07 | Add Product<br/>(blank name) | name = "" | Error Message | Product was added | Failed |
 | 07 | Add Product<br/>(blank name) | name = "" | Error Message | Error message | Worked |
