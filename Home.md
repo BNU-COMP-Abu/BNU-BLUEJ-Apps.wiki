@@ -8,5 +8,5 @@ I enrolled onto this course as I enjoy computers and coding a lot and would like
 3. [App03: Student Grades]()
 4. [App04: Stock Management]()
 ## Course Work Assessment Part B  
-5. [App05: Product Stock App]()
+5. [App05: Product Stock App](https://github.com/BNU-COMP-Abu/BNU-BLUEJ-Apps/wiki/Appo5-StockManager)
 6. [App06: Zuul Game]()
