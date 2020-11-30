@@ -82,6 +82,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
-
-
+* Add a search so you can find a product without the ID
+* Add Prices to the products
+* Be able to do deliver more than one product at a time 
+* Be able able to sell a variety of products at once  
+* Be able to track all items sold in the store 
