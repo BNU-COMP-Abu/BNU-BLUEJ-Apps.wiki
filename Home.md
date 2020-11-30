@@ -4,7 +4,7 @@ I enrolled onto this course as I enjoy computers and coding a lot and would like
 ## CO452 Lesson : Tue 13:30 Derek (also on Fri 10:30)
 ## Course work Assessment Part A 
 1. [App01: LabClass](https://github.com/BNU-COMP-Abu/BNU-BLUEJ-Apps/wiki/App01:-Lab-Classes)
-2. [App02: Ticket Machine]()
+2. [App02: Ticket Machine](https://github.com/BNU-COMP-Abu/BNU-BLUEJ-Apps/wiki/App02:-Ticket-Machine)
 3. [App03: Student Grades]()
 4. [App04: Stock Management]()
 ## Course Work Assessment Part B  
