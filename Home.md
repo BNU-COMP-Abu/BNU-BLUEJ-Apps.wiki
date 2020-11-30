@@ -1,1 +1,12 @@
-Welcome to the BNU-BLUEJ-Apps wiki!
+# Wiki Home Page: Abu Sufiyaan Ahmed ID: 22011615
+## BSc Hons Business Management and Information Systems 
+I enrolled onto this course as I enjoy computers and coding a lot and would like to pursue it in the future.
+## CO452 Lesson : Tue 13:30 Derek (also on Fri 10:30)
+## Course work Assessment Part A 
+1. [App01: LabClass]()
+2. [App02: Ticket Machine]()
+3. [App03: Student Grades]()
+4. [App04: Stock Management]()
+## Course Work Assessment Part B  
+5. [App05: Product Stock App]()
+6. [App06: Zuul Game]()
