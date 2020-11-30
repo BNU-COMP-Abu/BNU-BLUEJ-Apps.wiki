@@ -78,8 +78,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Testing](https://github.com/BNU-COMP-Abu/BNU-BLUEJ-Apps/blob/master/app05-stock/Test.txt)   
+  
 
 ## Evaluation (10  Marks)
 * Stock manager provide access to the Stock ArrayList
