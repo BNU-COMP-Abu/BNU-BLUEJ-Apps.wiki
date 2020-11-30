@@ -62,7 +62,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 03 | Add Product | id = 103,<br/> Name = "Nissan Micra" | Product added |  | |
 | 04 | Add Product | id = 104,<br/> Name = "Bently Continental" | Product added |  | |
 | 05 | Add Product | id = 105,<br/> Name = "Hyundai I30" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) |  name = "New Product" | New ID Added | New ID Added |  |
+| 06 | Add Product<br/>(duplicate ID) |  name = "New Product" | New ID Added | New ID Added | Worked |
 | 07 | Add Product<br/>(blank name) | name = "" | Error Message | Product was added | Failed |
 | 07 | Add Product<br/>(blank name) | name = "" | Error Message | Error message | Worked |
 | 08 | Remove Product | id = 101| Product removed | removing product 101 | Worked |
