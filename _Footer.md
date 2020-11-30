@@ -1,1 +1,1 @@
-**Bucks New University - Bsc Hons Business Management and Information Systems - CO452 Applications Programming - Abu Sufiyaan Ahmed - 22011615**
+**Bucks New University - Business Management and Information Systems - CO452 Applications Programming - Abu Sufiyaan Ahmed - 22011615**
