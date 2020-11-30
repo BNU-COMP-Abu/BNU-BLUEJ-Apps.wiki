@@ -66,11 +66,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 07 | Add Product<br/>(blank name) | name = "" | Error Message | Product was added | Failed |
 | 07 | Add Product<br/>(blank name) | name = "" | Error Message | Error message | Worked |
 | 08 | Remove Product | id = 101| Product removed | removing product 101 | Worked |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
+| 09 | Remove Product<br/>(invalid ID) | id = 2| Error Message | no error or product removed | |
+| 10 | Print All Products | Print Chosen | 10  | printed list of products | woked |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
+| 13 | Sell Product | id = 101,<br/> amount = 10 | quantity = 100 | 101: Volkswagen golf MK5 Stock Level:100<br/>101: Volkswagen golf MK5 Stock Level:90 |worked |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
