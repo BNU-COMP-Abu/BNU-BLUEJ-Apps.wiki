@@ -82,7 +82,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
   
 
 ## Evaluation (10  Marks)
-* Add a search so you can find a product without the ID
+* Add more info about the products such as colour and size
 * Add Prices to the products
 * Be able to do deliver more than one product at a time 
 * Be able able to sell a variety of products at once  
