@@ -57,11 +57,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 101,<br/> Name = "Volkswagen Golf MK5" | Product added |  | |
-| 02 | Add Product | id = 102,<br/> Name = "Honda Civic Type R" | Product added |  | |
-| 03 | Add Product | id = 103,<br/> Name = "Nissan Micra" | Product added |  | |
-| 04 | Add Product | id = 104,<br/> Name = "Bently Continental" | Product added |  | |
-| 05 | Add Product | id = 105,<br/> Name = "Hyundai I30" | Product added |  | |
+| 01 | Add Product | id = 101,<br/> Name = "Volkswagen Golf MK5" | Product added | product added | Worked|
+| 02 | Add Product | id = 102,<br/> Name = "Honda Civic Type R" | Product added | product added | Worked|
+| 03 | Add Product | id = 103,<br/> Name = "Nissan Micra" | Product added | product added  | worked|
+| 04 | Add Product | id = 104,<br/> Name = "Bently Continental" | Product added | product added | worked |
+| 05 | Add Product | id = 105,<br/> Name = "Hyundai I30" | Product added | product added | worked |
 | 06 | Add Product<br/>(duplicate ID) |  name = "New Product" | New ID Added | New ID Added | Worked |
 | 07 | Add Product<br/>(blank name) | name = "" | Error Message | Product was added | Failed |
 | 07 | Add Product<br/>(blank name) | name = "" | Error Message | Error message | Worked |
